@@ -1,0 +1,13 @@
+first try:
+{'faithfulness': 0.8333, 'context_recall': 0.6786, 'answer_similarity': 0.4930}
+
+
+目前 new_faiss在faiss的基础上 调整了pdf的读取、分块的参数、表格和文字的分离
+目前思考是否加入 embedding模型能力的比较
+
+
+
+
+eval_dataset_1:未使用 pdf的读取、分块的参数、表格和文字的分离   未使用 混合检索    未使用   新模型
+eval_dataset_1: 使用 pdf的读取、分块的参数、表格和文字的分离   未使用 混合检索    使用   新模型
+eval_dataset_2: 使用 pdf的读取、分块的参数、表格和文字的分离   使用 混合检索    使用   新模型

@@ -1,0 +1,4 @@
+Configuration	Faithfulness (Groundedness)	Context Precision		Answer Similarity
+Configuration 1	0.7875	0.5011	0.5660
+Configuration 2	0.7201	0.6431	0.5588
+Configuration 3	0.8423	0.6917	0.5620

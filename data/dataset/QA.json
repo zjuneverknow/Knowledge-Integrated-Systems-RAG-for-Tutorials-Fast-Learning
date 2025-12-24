@@ -1,0 +1,1132 @@
+[
+  {
+    "question": "What determines the material wealth of a society?",
+    "answer": "The society's stock of real assets (e.g., land, buildings, equipment, and knowledge)."
+  },
+  {
+    "question": "Which of the following are examples of real assets?",
+    "answer": "Land, machines (equipment), and knowledge (human capital)."
+  },
+  {
+    "question": "In a developed economy, through what instruments do individuals hold claims on real assets?",
+    "answer": "Through financial assets such as stocks, bonds, and bank deposits."
+  },
+  {
+    "question": "Which items are properly classified as financial assets?",
+    "answer": "Bonds and stocks (claims on income produced by real assets)."
+  },
+  {
+    "question": "Are derivatives and U.S. agency bonds considered financial assets or real assets?",
+    "answer": "They are financial assets."
+  },
+  {
+    "question": "Do financial assets directly increase a country's physical productive capacity?",
+    "answer": "No — financial assets do not directly add to productive capacity; they allocate claims on real assets and indirectly facilitate investment."
+  },
+  {
+    "question": "Which real asset was the most significant component of U.S. household wealth in 2021?",
+    "answer": "Residential real estate (housing)."
+  },
+  {
+    "question": "Which financial asset category was the least significant by total value for U.S. households in 2021?",
+    "answer": "Life insurance reserves (among the listed categories)."
+  },
+  {
+    "question": "Which financial asset was the largest by total value for U.S. households in 2021?",
+    "answer": "Pension reserves."
+  },
+  {
+    "question": "Overall, which single asset was the most significant item on U.S. households' balance sheets in 2021?",
+    "answer": "Residential real estate."
+  },
+  {
+    "question": "What was the largest liability for U.S. households by total value in 2021?",
+    "answer": "Mortgages."
+  },
+  {
+    "question": "Which category made up the largest proportion of financial assets held by U.S. households in 2021?",
+    "answer": "Pension reserves (retirement accounts)."
+  },
+  {
+    "question": "Approximately what percentage of U.S. household assets were financial assets in 2021?",
+    "answer": "About 71.1% of household assets were financial assets."
+  },
+  {
+    "question": "Which component was the largest contributor to U.S. domestic net worth in 2021?",
+    "answer": "Residential real estate (housing)."
+  },
+  {
+    "question": "Which of the following was the smallest component of U.S. domestic net worth in 2021?",
+    "answer": "Inventories (business inventories) were among the smallest components listed."
+  },
+  {
+    "question": "What was the estimated domestic net worth of the United States in 2021 (rounded)?",
+    "answer": "$86.282 trillion (approximate figure for 2021)."
+  },
+  {
+    "question": "How is a fixed-income security defined?",
+    "answer": "A security that pays a fixed stream of income or income determined by a specified formula for the life of the security."
+  },
+  {
+    "question": "What does a debt security typically pay to the holder?",
+    "answer": "A fixed stream of income, or a stream determined by a predefined formula (interest and eventual principal repayment)."
+  },
+  {
+    "question": "What characteristics usually describe money market securities?",
+    "answer": "They are short-term, highly marketable (liquid), and generally low risk."
+  },
+  {
+    "question": "Which of these is an example of a derivative security?",
+    "answer": "A call option on a stock or a commodity futures contract — both are derivatives."
+  },
+  {
+    "question": "On what does the value of a derivative security primarily depend?",
+    "answer": "On the value of the underlying or related security (the reference asset)."
+  },
+  {
+    "question": "Although derivatives can be used for speculation, what is their most common business use?",
+    "answer": "To hedge (offset) risks associated with price changes in underlying assets."
+  },
+  {
+    "question": "Which function is NOT provided by financial assets: consumption timing, risk allocation, separation of ownership and control, or elimination of risk?",
+    "answer": "Elimination of risk — financial assets allow allocation of risk but cannot eliminate it entirely."
+  },
+  {
+    "question": "What term describes the potential conflict between company management and shareholders?",
+    "answer": "The agency problem (agency conflict)."
+  },
+  {
+    "question": "What is one disadvantage of compensating managers with stock options?",
+    "answer": "It can create incentives to manipulate short-term information or earnings to temporarily inflate stock price for personal gain."
+  },
+  {
+    "question": "Which mechanisms have evolved to mitigate agency problems in corporations?",
+    "answer": "Stock-based compensation, active boards of directors, security analyst monitoring, and takeover threats."
+  },
+  {
+    "question": "Which mechanism generally offers the strongest protection against incompetent management from a shareholder perspective?",
+    "answer": "The threat of takeover (market for corporate control)."
+  },
+  {
+    "question": "In theory, what effect should an efficient takeover market have on a firm's management and stock price?",
+    "answer": "It should lead to improved management and an increase in the firm's stock price."
+  },
+  {
+    "question": "What types of corporate misconduct were central to the major scandals uncovered between 2000 and 2002?",
+    "answer": "Manipulation of financial data (accounting fraud), biased analyst reports, and improper IPO allocations."
+  },
+  {
+    "question": "Name at least two major requirements introduced by the Sarbanes–Oxley Act to improve corporate governance.",
+    "answer": "More independent directors on boards and personal certification of financial statements by the CEO and CFO, plus restrictions on auditors providing certain non-audit services."
+  },
+  {
+    "question": "What does asset allocation refer to in portfolio management?",
+    "answer": "The process of allocating investments across broad asset classes (e.g., stocks, bonds, cash) to achieve a desired risk-return profile."
+  },
+  {
+    "question": "What is security selection in the investment process?",
+    "answer": "Choosing specific securities within an asset class based on valuation, fundamentals, or expected performance."
+  },
+  {
+    "question": "Which portfolio construction approach begins with detailed security analysis?",
+    "answer": "Bottom-up approach (starts with individual securities)."
+  },
+  {
+    "question": "Which portfolio construction approach begins with determining asset allocation?",
+    "answer": "Top-down approach (starts with macro and asset allocation decisions)."
+  },
+  {
+    "question": "Give examples of financial intermediaries.",
+    "answer": "Commercial banks, insurance companies, investment companies (mutual funds), and credit unions."
+  },
+  {
+    "question": "Why do financial intermediaries exist for small investors?",
+    "answer": "Because small investors cannot efficiently diversify broadly or assess credit risk and other investment details on their own."
+  },
+  {
+    "question": "Which financial institution specializes in helping companies raise capital by selling securities?",
+    "answer": "Investment banks (investment bankers)."
+  },
+  {
+    "question": "How do commercial banks differ from typical non-financial businesses regarding their assets and liabilities?",
+    "answer": "Both the assets and liabilities of commercial banks are mostly financial (loans, securities, deposits), unlike non-financial firms whose assets are often physical."
+  },
+  {
+    "question": "In 2021, what was the most significant financial asset category on U.S. commercial banks' balance sheets?",
+    "answer": "Loans and leases."
+  },
+  {
+    "question": "In 2021, what was the largest liability item for U.S. commercial banks?",
+    "answer": "Customer deposits."
+  },
+  {
+    "question": "For U.S. nonfinancial businesses in 2021, which real asset was most significant by total value?",
+    "answer": "Nonresidential real estate (or real estate broadly)."
+  },
+  {
+    "question": "Which real asset was least significant for U.S. nonfinancial businesses by value in 2021?",
+    "answer": "Inventory (relative to other real assets listed)."
+  },
+  {
+    "question": "Which liability category was among the least significant for U.S. nonfinancial businesses in 2021?",
+    "answer": "Inventories (from the given options, inventories appear as a smaller category among liabilities listed)."
+  },
+  {
+    "question": "Which liability type was most significant for U.S. nonfinancial businesses in 2021?",
+    "answer": "Bank loans and mortgages (or debt securities depending on categorization); from the provided choices, bank loans and mortgages were significant."
+  },
+  {
+    "question": "Which financial asset category was the least significant for U.S. nonfinancial businesses in 2021?",
+    "answer": "Cash and deposits (relative to other financial assets listed)."
+  },
+  {
+    "question": "Where are newly issued securities first sold to investors?",
+    "answer": "In the primary market."
+  },
+  {
+    "question": "Where are previously issued securities traded among investors?",
+    "answer": "In the secondary market."
+  },
+  {
+    "question": "What services do investment bankers typically perform for issuing firms?",
+    "answer": "They market new issues, advise on pricing and timing, and help design securities to meet issuer and investor needs."
+  },
+  {
+    "question": "Which U.S. law historically prohibited banks from both accepting deposits and underwriting securities until its repeal?",
+    "answer": "The Glass–Steagall Act."
+  },
+  {
+    "question": "What is the name given to the spread between LIBOR and the Treasury-bill rate?",
+    "answer": "The TED spread (Treasury-Eurodollar spread)."
+  },
+  {
+    "question": "Which government-sponsored entities were instrumental in creating mortgage-backed securities by buying mortgages and pooling them?",
+    "answer": "FNMA (Fannie Mae) and FHLMC (Freddie Mac) played major roles in the secondary mortgage market and securitization."
+  },
+  {
+    "question": "Converting a portfolio of mortgages into pass-through securities is an example of what financial process?",
+    "answer": "Securitization (creating mortgage-backed securities) or unbundling and repackaging credit risk."
+  },
+  {
+    "question": "Which statement about mortgage-backed securities is correct?",
+    "answer": "They aggregate individual mortgages into pools; purchasers receive the principal and interest payments from the pool, and originators may continue servicing the loans."
+  },
+  {
+    "question": "What type of structured product was designed to concentrate credit risk onto one tranche while protecting others?",
+    "answer": "Collateralized Debt Obligations (CDOs)."
+  },
+  {
+    "question": "What instrument functions essentially as insurance against default on one or more borrowers?",
+    "answer": "Credit Default Swaps (CDS)."
+  },
+  {
+    "question": "What underlying technology enables secure, immutable records for cryptocurrencies?",
+    "answer": "Blockchain (distributed ledger technology)."
+  },
+  {
+    "question": "What major issue limits the use of many cryptocurrencies as a reliable store of value?",
+    "answer": "High price volatility."
+  },
+  {
+    "question": "Which two countries were known for banning or restricting initial coin offerings (ICOs) in the early cryptocurrency era?",
+    "answer": "China and South Korea implemented strict ICO restrictions or bans."
+  },
+  {
+    "question": "Which regulatory rule was scaled back for smaller banks by the Economic Growth, Regulatory Relief, and Consumer Protection Act of 2018?",
+    "answer": "The Volcker Rule exemptions and related regulatory relief for smaller institutions were part of that act."
+  },
+  {
+    "question": "Under the 2018 regulatory changes, many larger banks were reassessed and no longer automatically considered what?",
+    "answer": "Systemically important (subject to certain stricter designations)."
+  },
+  {
+    "question": "Which characteristic is NOT typical of money market instruments?",
+    "answer": "Long maturity — money market instruments are short-term, so long maturity is not typical."
+  },
+  {
+    "question": "The money market is a subsector of which broader market category?",
+    "answer": "The capital market (money market is the short-term segment of the financial markets)."
+  },
+  {
+    "question": "What do Treasury Inflation-Protected Securities (TIPS) provide to investors?",
+    "answer": "Interest payments and principal adjusted for inflation, resulting in a constant real (inflation-adjusted) income stream."
+  },
+  {
+    "question": "Which security listed is NOT a money market instrument: T-bill, negotiable CD, commercial paper, Treasury bond, or Eurodollar deposit?",
+    "answer": "Treasury bond — it is a longer-term (capital market) instrument, not a money market instrument."
+  },
+  {
+    "question": "Who initially issues Treasury bills (T-bills) to raise funds?",
+    "answer": "The U.S. federal government (through the Treasury)."
+  },
+  {
+    "question": "In secondary market terminology, what does the 'bid' price represent for a dealer in T-bills?",
+    "answer": "The bid is the price at which the dealer is willing to buy the T-bill (from a seller)."
+  },
+  {
+    "question": "Which asset-backed security type had the largest outstanding value in 2020 according to common categorizations?",
+    "answer": "Automobile asset-backed securities were among the largest categories in some reports."
+  },
+  {
+    "question": "Which category was the smallest component of the fixed-income market in some 2020 breakdowns?",
+    "answer": "Other asset-backed debt was shown as a relatively small component in certain classifications."
+  },
+  {
+    "question": "Which component often represents the largest share of the fixed-income market: Treasury, asset-backed, corporate, tax-exempt, or mortgage-backed debt?",
+    "answer": "Treasury debt is typically the largest single component."
+  },
+  {
+    "question": "Which of the following is NOT commonly considered part of the money market: repurchase agreements, Eurodollars, REITs, money market mutual funds, or commercial paper?",
+    "answer": "Real Estate Investment Trusts (REITs) are not a money market instrument."
+  },
+  {
+    "question": "Who typically issues commercial paper?",
+    "answer": "Large, well-known corporations issue commercial paper as short-term unsecured debt."
+  },
+  {
+    "question": "What best describes Eurodollars?",
+    "answer": "Dollar-denominated deposits held at foreign banks or at foreign branches of U.S. banks (outside the U.S.)."
+  },
+  {
+    "question": "What term is used for deposits that commercial banks hold at the Federal Reserve?",
+    "answer": "Federal funds (bank reserves held at the Fed)."
+  },
+  {
+    "question": "What is the federal funds rate?",
+    "answer": "The overnight interest rate banks charge one another for lending excess reserves held at the Federal Reserve."
+  },
+  {
+    "question": "Which statements about municipal bonds are typically true regarding issuer and tax treatment?",
+    "answer": "Municipal bonds are issued by state or local governments; interest is generally exempt from federal income tax and may be exempt from state/local tax in the issuing state."
+  },
+  {
+    "question": "What feature defines a corporate convertible bond?",
+    "answer": "It gives the holder the right to exchange the bond for a specified number of the issuing company's common shares."
+  },
+  {
+    "question": "In the event of bankruptcy, who has priority: common shareholders, preferred shareholders, or bondholders?",
+    "answer": "Bondholders have higher priority than preferred shareholders, who in turn have priority over common shareholders; common shareholders can lose their entire equity investment."
+  },
+  {
+    "question": "Are preferred stock dividends usually contractual obligations or discretionary?",
+    "answer": "Preferred dividends are typically not contractual obligations but are often cumulative (missed dividends must be paid before common dividends)."
+  },
+  {
+    "question": "How is the Dow Jones Industrial Average (DJIA) constructed?",
+    "answer": "It is a price-weighted index of 30 large blue-chip U.S. stocks; the index uses a divisor that is adjusted for stock splits and similar events."
+  },
+  {
+    "question": "Which well-known indices are market-value (market-cap) weighted?",
+    "answer": "The New York Stock Exchange Composite Index and the S&P 500 are market-value weighted."
+  },
+  {
+    "question": "How is the DJIA calculated mathematically?",
+    "answer": "By adding the prices of the 30 component stocks and dividing by the DJIA divisor (adjusted for splits and other events)."
+  },
+  {
+    "question": "Given three stocks with prices $40, $70, and $10, what is the price-weighted index value (simple average of prices)?",
+    "answer": "The simple price-weighted index equals (40 + 70 + 10) / 3 = 40."
+  },
+  {
+    "question": "If a value-weighted index using those three stocks and a given divisor yields 490, what would the index remain after certain stock splits if market cap is unchanged?",
+    "answer": "The value-weighted index remains 490 if market capitalization and divisor adjustments keep the index level constant after splits."
+  },
+  {
+    "question": "If a Treasury bond shows an ask price of 104.250 in the Wall Street Journal, what dollar amount would a buyer pay per $1,000 par?",
+    "answer": "The buyer would pay $1,042.50 per $1,000 par (104.250% of par)."
+  },
+  {
+    "question": "What distinguishes a primary market transaction from a secondary market transaction?",
+    "answer": "A primary market transaction involves the issuance of new securities to raise capital for the issuer, while a secondary market transaction involves investors trading previously issued securities with each other."
+  },
+  {
+    "question": "Why do corporations prefer to raise capital through the primary market rather than the secondary market?",
+    "answer": "Because the primary market allows the firm to directly receive funding from new investors, whereas secondary market trading does not provide capital to the issuing company."
+  },
+  {
+    "question": "What is the main purpose of a seasoned equity offering (SEO)?",
+    "answer": "To raise additional equity capital by issuing new shares after the company has already gone public."
+  },
+  {
+    "question": "What is an initial public offering (IPO)?",
+    "answer": "A process in which a private company issues shares to the public for the first time, becoming a publicly traded company."
+  },
+  {
+    "question": "Why do underwriters typically underprice IPOs?",
+    "answer": "To ensure successful subscription, reduce risk of undersubscription, generate investor enthusiasm, and create favorable aftermarket performance."
+  },
+  {
+    "question": "What is the underwriting spread in an IPO?",
+    "answer": "The difference between the price the underwriter pays the issuing company and the price at which the underwriter sells the shares to the public."
+  },
+  {
+    "question": "What is a firm commitment underwriting?",
+    "answer": "An underwriting arrangement where the underwriter purchases the entire issue from the issuer and resells it to the public, assuming full financial risk."
+  },
+  {
+    "question": "What is a best-efforts underwriting?",
+    "answer": "An arrangement where the underwriter agrees to sell as much of the issue as possible but does not guarantee the sale of the entire issue."
+  },
+  {
+    "question": "What is the function of a prospectus in the issuance of securities?",
+    "answer": "It provides investors with detailed information about the issuing company, the security being offered, risks, financial statements, and use of proceeds."
+  },
+  {
+    "question": "Why is the roadshow an essential part of the IPO process?",
+    "answer": "Because it helps underwriters gauge investor interest, refine pricing, promote the offering, and build demand for the new shares."
+  },
+  {
+    "question": "What is the quiet period in an IPO context?",
+    "answer": "The period during which the company and underwriters must limit public communications to avoid influencing market perception before the IPO pricing."
+  },
+  {
+    "question": "What is bookbuilding in IPO underwriting?",
+    "answer": "The process by which underwriters collect investor indications of interest and price preferences to determine the final offer price."
+  },
+  {
+    "question": "Why do many IPOs experience a price jump on the first day of trading?",
+    "answer": "Because of underpricing, strong investor demand, limited share float, and market enthusiasm for new listings."
+  },
+  {
+    "question": "What is a secondary offering?",
+    "answer": "A sale of shares by existing shareholders, such as founders or early investors, rather than by the company issuing new shares."
+  },
+  {
+    "question": "What distinguishes a primary offering from a secondary offering?",
+    "answer": "A primary offering raises new capital for the firm, whereas a secondary offering transfers shares between existing investors without raising capital."
+  },
+  {
+    "question": "Why might a firm choose to delist from a public exchange?",
+    "answer": "Reasons include reducing regulatory burden, cost savings, pursuing a private restructuring, or failing to meet listing requirements."
+  },
+  {
+    "question": "What is the role of the SEC in securities offerings?",
+    "answer": "The SEC ensures full and fair disclosure to protect investors, reviews registration statements, and enforces securities regulations."
+  },
+  {
+    "question": "How does market liquidity benefit investors?",
+    "answer": "It allows investors to buy and sell securities quickly with minimal price impact, reducing transaction costs and uncertainty."
+  },
+  {
+    "question": "Why is transparency important for financial markets?",
+    "answer": "Because transparency reduces information asymmetry, enhances trust, improves pricing efficiency, and protects investors."
+  },
+  {
+    "question": "What is a limit order in stock trading?",
+    "answer": "An order to buy or sell a security at a specified price or better, offering price control but no guarantee of execution."
+  },
+  {
+    "question": "What is a market order?",
+    "answer": "An order to immediately buy or sell a security at the best available price, guaranteeing execution but not the exact price."
+  },
+  {
+    "question": "Why do many investors prefer limit orders over market orders?",
+    "answer": "Limit orders provide control over the execution price and reduce exposure to volatile price movements."
+  },
+  {
+    "question": "What is a stop-loss order?",
+    "answer": "An order that becomes a market order when a security reaches a specified price, used to limit losses."
+  },
+  {
+    "question": "Why might a stop-loss order cause unexpected losses during volatile markets?",
+    "answer": "Because once triggered, it becomes a market order that may execute at a much lower price due to rapid price swings."
+  },
+  {
+    "question": "What is the bid-ask spread?",
+    "answer": "The difference between the price buyers are willing to pay (bid) and the price sellers ask (ask), representing transaction cost and liquidity."
+  },
+  {
+    "question": "How does high liquidity affect the bid-ask spread?",
+    "answer": "High liquidity generally narrows the spread because more buyers and sellers compete in the market."
+  },
+  {
+    "question": "What is the role of market makers?",
+    "answer": "They provide liquidity by continuously quoting buy and sell prices and standing ready to trade with investors."
+  },
+  {
+    "question": "Why do exchanges require market makers?",
+    "answer": "To ensure orderly trading, maintain liquidity, reduce spreads, and enhance market efficiency."
+  },
+  {
+    "question": "What is high-frequency trading (HFT)?",
+    "answer": "A form of algorithmic trading that uses extremely fast execution speeds to exploit small price inefficiencies."
+  },
+  {
+    "question": "Why is HFT controversial?",
+    "answer": "Because critics argue it may create unfair advantages, increase systemic risk, and cause flash crashes."
+  },
+  {
+    "question": "What is the purpose of circuit breakers in stock exchanges?",
+    "answer": "To temporarily halt trading during extreme market declines to prevent panic and allow information to be absorbed."
+  },
+  {
+    "question": "What is a dark pool?",
+    "answer": "A private trading venue where large institutional trades can be executed anonymously to reduce market impact."
+  },
+  {
+    "question": "What is the primary disadvantage of dark pools?",
+    "answer": "Lack of transparency, which may harm price discovery and create information asymmetry."
+  },
+  {
+    "question": "What is the main difference between an exchange and an over-the-counter (OTC) market?",
+    "answer": "Exchanges provide centralized trading with standardized rules, while OTC markets consist of decentralized dealer networks."
+  },
+  {
+    "question": "Why is counterparty risk generally higher in OTC markets?",
+    "answer": "Because OTC trades depend on the financial health of the specific counterparty rather than a clearinghouse guarantee."
+  },
+  {
+    "question": "What is a clearinghouse?",
+    "answer": "An institution that guarantees trade settlement, reducing counterparty risk by standing between buyers and sellers."
+  },
+  {
+    "question": "How do margin requirements reduce risk in securities trading?",
+    "answer": "They ensure traders post collateral to cover potential losses, protecting brokers and reducing systemic risk."
+  },
+  {
+    "question": "What is a margin call?",
+    "answer": "A demand from a broker for additional funds when the investor's equity falls below the required maintenance margin."
+  },
+  {
+    "question": "What is short selling?",
+    "answer": "Borrowing shares, selling them, and later repurchasing them at hopefully lower prices to profit from price declines."
+  },
+  {
+    "question": "What major risk does short selling involve?",
+    "answer": "Unlimited potential losses because a stock’s price can rise indefinitely."
+  },
+  {
+    "question": "What is a short squeeze?",
+    "answer": "A rapid price increase that forces short sellers to buy shares to cover positions, accelerating upward price pressure."
+  },
+  {
+    "question": "Why might a company execute a stock buyback?",
+    "answer": "To return capital to shareholders, signal confidence, increase EPS, and optimize its capital structure."
+  },
+  {
+    "question": "What is the difference between cash dividends and stock repurchases?",
+    "answer": "Cash dividends distribute cash to shareholders, while stock repurchases reduce the number of shares outstanding, often boosting share price."
+  },
+  {
+    "question": "Why are stock repurchases sometimes preferred over dividends?",
+    "answer": "Because repurchases offer tax advantages, flexibility, and potential share price support."
+  },
+  {
+    "question": "What is a stock split?",
+    "answer": "An action that increases the number of shares outstanding by splitting each share into multiple shares, reducing the price proportionally."
+  },
+  {
+    "question": "Why do companies implement stock splits?",
+    "answer": "To make shares more affordable to retail investors while signaling optimism about future performance."
+  },
+  {
+    "question": "What is the efficient market hypothesis (EMH)?",
+    "answer": "The theory that security prices fully reflect all available information, making it difficult to consistently outperform the market."
+  },
+  {
+    "question": "What distinguishes the weak form of EMH?",
+    "answer": "It asserts that all information contained in past prices is already reflected in current prices."
+  },
+  {
+    "question": "What distinguishes the semi-strong form of EMH?",
+    "answer": "It states that all publicly available information is already reflected in stock prices."
+  },
+  {
+    "question": "What distinguishes the strong form of EMH?",
+    "answer": "It claims that all information, including insider information, is reflected in stock prices."
+  },
+  {
+    "question": "Why does EMH imply that technical analysis should not consistently outperform the market?",
+    "answer": "Because past price patterns are already incorporated into market prices under EMH."
+  },
+  {
+    "question": "Why does EMH imply that fundamental analysis may not consistently produce abnormal returns?",
+    "answer": "Because publicly available information is quickly incorporated into prices, reducing potential arbitrage opportunities."
+  },
+  {
+    "question": "What is an abnormal return?",
+    "answer": "The return beyond what is predicted by a risk model or benchmark, often used to evaluate active management performance."
+  },
+  {
+    "question": "Why are anomalies a challenge to the efficient market hypothesis?",
+    "answer": "Because anomalies represent consistent patterns in returns that suggest markets may not be fully efficient."
+  },
+  {
+    "question": "What is the value effect anomaly?",
+    "answer": "The empirical tendency for value stocks to outperform growth stocks over long periods."
+  },
+  {
+    "question": "What is the size effect?",
+    "answer": "The tendency for small-cap stocks to outperform large-cap stocks on a risk-adjusted basis."
+  },
+  {
+    "question": "What is a behavioral explanation for the momentum anomaly?",
+    "answer": "Investors may underreact to new information, causing trends to persist temporarily."
+  },
+  {
+    "question": "What is loss aversion in behavioral finance?",
+    "answer": "The tendency for individuals to prefer avoiding losses more strongly than acquiring equivalent gains."
+  },
+  {
+    "question": "What is mental accounting?",
+    "answer": "A behavioral bias where investors separate their finances into distinct categories, affecting rational decision-making."
+  },
+  {
+    "question": "What is overconfidence bias in investing?",
+    "answer": "The tendency of investors to overestimate their knowledge and forecasting ability, often leading to excessive trading."
+  },
+  {
+    "question": "Why is excessive trading often harmful to investors?",
+    "answer": "Because transaction costs and poor timing often reduce overall returns."
+  },
+  {
+    "question": "What is the disposition effect?",
+    "answer": "Investors’ tendency to sell winning investments too early and hold losing investments too long."
+  },
+  {
+    "question": "Why does diversification reduce portfolio risk?",
+    "answer": "Because it spreads exposure across many assets, reducing the impact of individual asset volatility."
+  },
+  {
+    "question": "What is systematic risk?",
+    "answer": "Market-wide risk that cannot be diversified away, such as interest rate or economic shocks."
+  },
+  {
+    "question": "What is unsystematic risk?",
+    "answer": "Company-specific or industry-specific risk that can be reduced through diversification."
+  },
+  {
+    "question": "Which type of risk does a well-diversified portfolio primarily eliminate?",
+    "answer": "Unsystematic (idiosyncratic) risk."
+  },
+  {
+    "question": "What is the capital asset pricing model (CAPM) used for?",
+    "answer": "Estimating the expected return of an asset based on its systematic risk (beta)."
+  },
+  {
+    "question": "According to CAPM, what does beta measure?",
+    "answer": "The sensitivity of a security’s returns to movements in the overall market."
+  },
+  {
+    "question": "What does a beta greater than 1 imply?",
+    "answer": "The asset is more volatile than the market and tends to amplify market movements."
+  },
+  {
+    "question": "What does a beta less than 1 imply?",
+    "answer": "The asset is less volatile than the market and tends to move less aggressively."
+  },
+  {
+    "question": "What does it mean if a stock has a negative beta?",
+    "answer": "The stock tends to move opposite the market, offering potential hedging benefits."
+  },
+  {
+    "question": "Why is the risk-free rate used in CAPM?",
+    "answer": "Because it represents the baseline return with no risk, forming part of the required rate of return."
+  },
+  {
+    "question": "What does the market risk premium represent?",
+    "answer": "The excess return investors demand for taking on systematic risk rather than holding risk-free assets."
+  },
+  {
+    "question": "Why is CAPM considered a single-factor model?",
+    "answer": "Because it explains returns using only one source of risk: market risk."
+  },
+  {
+    "question": "What distinguishes the Fama–French three-factor model from CAPM?",
+    "answer": "It includes size and value factors in addition to market risk."
+  },
+  {
+    "question": "What does the Fama–French value factor (HML) capture?",
+    "answer": "The performance difference between high book-to-market (value) stocks and low book-to-market (growth) stocks."
+  },
+  {
+    "question": "What does the momentum factor (UMD) represent?",
+    "answer": "The tendency of stocks with strong recent performance to continue outperforming in the short term."
+  },
+  {
+    "question": "Why might multifactor models outperform CAPM in explaining returns?",
+    "answer": "Because they incorporate additional sources of systematic risk beyond market risk alone."
+  },
+  {
+    "question": "What is the purpose of portfolio rebalancing?",
+    "answer": "To restore a portfolio to its target allocation after market movements cause drift."
+  },
+  {
+    "question": "Why might an investor use dollar-cost averaging?",
+    "answer": "To reduce timing risk by investing equal amounts at regular intervals regardless of market conditions."
+  },
+  {
+    "question": "What is the difference between active and passive portfolio management?",
+    "answer": "Active management seeks to outperform the market through security selection and timing, while passive management aims to match market performance at lower cost."
+  },
+  {
+    "question": "Why do passive strategies typically have lower fees than active strategies?",
+    "answer": "Because passive strategies require less research, trading, and portfolio monitoring."
+  },
+  {
+    "question": "What is tracking error in portfolio management?",
+    "answer": "The deviation of a fund’s returns from its benchmark index."
+  },
+  {
+    "question": "What is the Sharpe ratio used for?",
+    "answer": "Measuring risk-adjusted return by comparing excess return to total volatility."
+  },
+  {
+    "question": "Why is standard deviation used as a measure of total risk?",
+    "answer": "Because it reflects the variability of returns around the mean, capturing both upside and downside volatility."
+  },
+  {
+    "question": "What is the purpose of stress testing a portfolio?",
+    "answer": "To assess portfolio resilience under extreme but plausible market conditions."
+  },
+  {
+    "question": "What is value-at-risk (VaR)?",
+    "answer": "A measure estimating the maximum expected loss over a specified period at a given confidence level."
+  },
+  {
+    "question": "Why is VaR criticized as a risk measure?",
+    "answer": "Because it does not capture tail risk beyond the confidence threshold and may underestimate extreme events."
+  },
+  {
+    "question": "What is conditional value-at-risk (CVaR)?",
+    "answer": "The expected loss given that the loss exceeds the VaR threshold, capturing tail risk."
+  },
+  {
+    "question": "Why do pension funds often invest heavily in bonds?",
+    "answer": "Because bonds offer predictable cash flows that match long-term liability structures."
+  },
+  {
+    "question": "What is liability-driven investing (LDI)?",
+    "answer": "An investment approach that focuses on aligning portfolio returns with future liabilities."
+  },
+  {
+    "question": "Why do endowments typically have high allocation to alternative assets?",
+    "answer": "To achieve higher long-term returns and diversification benefits beyond traditional stocks and bonds."
+  },
+  {
+    "question": "What is the key advantage of private equity investments?",
+    "answer": "Potentially higher returns through active management, operational improvement, and longer investment horizons."
+  },
+  {
+    "question": "What is a disadvantage of private equity?",
+    "answer": "Illiquidity and long lock-up periods, which limit investor flexibility."
+  },
+  {
+    "question": "Why do hedge funds use leverage?",
+    "answer": "To amplify returns, though at the cost of increased risk."
+  },
+  {
+    "question": "What is the main regulatory difference between hedge funds and mutual funds?",
+    "answer": "Hedge funds face fewer regulatory restrictions and are typically open only to accredited investors."
+  },
+  {
+    "question": "Why are mutual funds required to offer daily liquidity?",
+    "answer": "To protect retail investors by ensuring they can redeem shares at net asset value (NAV)."
+  },
+  {
+    "question": "What is the net asset value (NAV) of a mutual fund?",
+    "answer": "The per-share value of the fund, calculated as total assets minus liabilities divided by the number of shares outstanding."
+  },
+  {
+    "question": "What is an exchange-traded fund (ETF)?",
+    "answer": "A pooled investment vehicle that trades on exchanges like a stock while tracking an index or asset class."
+  },
+  {
+    "question": "Why do ETFs typically have lower expense ratios than mutual funds?",
+    "answer": "Because ETFs often follow passive indexing strategies and have lower operating costs."
+  },
+  {
+    "question": "What is the creation/redemption mechanism in ETFs?",
+    "answer": "A process allowing authorized participants to exchange ETF shares for underlying securities, keeping ETF prices close to NAV."
+  },
+  {
+    "question": "What is the primary purpose of a bond's coupon rate?",
+    "answer": "The coupon rate determines the periodic interest payments the bondholder receives as compensation for lending money to the issuer."
+  },
+  {
+    "question": "What happens to a bond’s price when market interest rates rise?",
+    "answer": "The bond’s price falls because its fixed coupon becomes less attractive relative to new bonds issued at higher rates."
+  },
+  {
+    "question": "Why do long-duration bonds carry more interest rate risk than short-duration bonds?",
+    "answer": "Because their cash flows occur further into the future, making their present value more sensitive to changes in interest rates."
+  },
+  {
+    "question": "What is default risk in bond investing?",
+    "answer": "The risk that the bond issuer will be unable to meet interest or principal payment obligations."
+  },
+  {
+    "question": "How do credit rating agencies influence bond prices?",
+    "answer": "Lower credit ratings increase perceived risk, leading to lower bond prices and higher yields."
+  },
+  {
+    "question": "What is a callable bond?",
+    "answer": "A bond that allows the issuer to repurchase the bond before maturity, typically when interest rates fall."
+  },
+  {
+    "question": "Why do callable bonds offer higher coupons than similar non-callable bonds?",
+    "answer": "Because investors demand extra compensation for call risk—the risk that the bond may be redeemed early."
+  },
+  {
+    "question": "What is a puttable bond?",
+    "answer": "A bond that gives the investor the right to sell the bond back to the issuer at a predetermined price before maturity."
+  },
+  {
+    "question": "How does inflation affect the real return on a bond?",
+    "answer": "Inflation erodes the purchasing power of fixed interest payments, reducing real returns."
+  },
+  {
+    "question": "What is reinvestment risk?",
+    "answer": "The risk that future coupon payments cannot be reinvested at the bond’s original yield."
+  },
+  {
+    "question": "Why are zero-coupon bonds highly sensitive to interest rate changes?",
+    "answer": "Because they make no periodic payments and all cash flows occur at maturity, maximizing duration."
+  },
+  {
+    "question": "What is yield to maturity (YTM)?",
+    "answer": "The internal rate of return an investor earns by holding a bond until maturity, assuming coupons are reinvested at the same rate."
+  },
+  {
+    "question": "How does current yield differ from yield to maturity?",
+    "answer": "Current yield considers only annual coupon divided by price, while YTM considers total return including price changes and reinvestment."
+  },
+  {
+    "question": "What is a bond’s yield spread?",
+    "answer": "The difference between the yield of the bond and the yield of a benchmark security, often a Treasury bond."
+  },
+  {
+    "question": "Why do investors monitor the yield curve?",
+    "answer": "Because the yield curve indicates market expectations about future interest rates, growth, and inflation."
+  },
+  {
+    "question": "What does an inverted yield curve typically signal?",
+    "answer": "A potential economic recession, as short-term yields rise above long-term yields."
+  },
+  {
+    "question": "What is duration used for in bond portfolio management?",
+    "answer": "Duration measures interest rate sensitivity, helping investors manage exposure to rate movements."
+  },
+  {
+    "question": "What is convexity in bonds?",
+    "answer": "A measure of how the duration of a bond changes as interest rates change, improving accuracy of price estimates."
+  },
+  {
+    "question": "Why is positive convexity desirable?",
+    "answer": "Because it means bond prices rise more when rates fall than they fall when rates rise by the same amount."
+  },
+  {
+    "question": "What is negative convexity and when does it occur?",
+    "answer": "Negative convexity occurs in callable bonds, where price appreciation is limited because the issuer may call the bond early."
+  },
+  {
+    "question": "Why do mortgage-backed securities exhibit negative convexity?",
+    "answer": "Because homeowners refinance when rates fall, limiting price gains for investors holding mortgage-backed securities."
+  },
+  {
+    "question": "What is prepayment risk?",
+    "answer": "The risk that borrowers will repay loans earlier than expected, reducing interest income for lenders."
+  },
+  {
+    "question": "What is extension risk?",
+    "answer": "The risk that borrowers will delay repayment when interest rates rise, extending the life of the security."
+  },
+  {
+    "question": "What distinguishes investment-grade bonds from high-yield bonds?",
+    "answer": "Investment-grade bonds have higher credit ratings and lower default risk, while high-yield bonds offer higher returns due to greater default risk."
+  },
+  {
+    "question": "What is sovereign risk?",
+    "answer": "The risk that a government issuer may default or restructure its debt obligations."
+  },
+  {
+    "question": "Why are U.S. Treasury securities considered risk-free?",
+    "answer": "Because they are backed by the full faith and credit of the U.S. government and have negligible default risk."
+  },
+  {
+    "question": "What is the role of a bond indenture?",
+    "answer": "It specifies the rights and obligations of both the issuer and bondholders, including covenants and restrictions."
+  },
+  {
+    "question": "What are protective covenants?",
+    "answer": "Contractual clauses designed to protect bondholders by restricting issuer actions that may increase risk."
+  },
+  {
+    "question": "What is a sinking fund provision?",
+    "answer": "A requirement that the issuer set aside funds periodically to retire a portion of the debt."
+  },
+  {
+    "question": "Why do some investors prefer bonds with sinking fund provisions?",
+    "answer": "Because they reduce default risk by ensuring systematic debt repayment."
+  },
+  {
+    "question": "What is credit risk premium?",
+    "answer": "The additional yield investors demand for bearing default risk compared to risk-free securities."
+  },
+  {
+    "question": "What causes credit spreads to widen?",
+    "answer": "Increased economic uncertainty, rising default risk, or deteriorating credit conditions."
+  },
+  {
+    "question": "What causes credit spreads to narrow?",
+    "answer": "Improving economic conditions and lower perceived default risk."
+  },
+  {
+    "question": "Why do bonds trade at a premium?",
+    "answer": "Because their coupon rate is higher than the current market interest rate."
+  },
+  {
+    "question": "Why do bonds trade at a discount?",
+    "answer": "Because their coupon rate is lower than the prevailing market interest rate."
+  },
+  {
+    "question": "What is a bond ladder?",
+    "answer": "A portfolio strategy involving bonds with staggered maturities to manage interest rate risk and reinvestment risk."
+  },
+  {
+    "question": "Why do some investors prefer bond ladders?",
+    "answer": "Because they provide predictable cash flows and reduce timing risk."
+  },
+  {
+    "question": "What is immunization in bond portfolio management?",
+    "answer": "A strategy that matches the duration of assets and liabilities to protect against interest rate changes."
+  },
+  {
+    "question": "What is a floating-rate note?",
+    "answer": "A bond with interest payments that adjust periodically based on a reference rate."
+  },
+  {
+    "question": "Why do floating-rate notes reduce interest rate risk?",
+    "answer": "Because their payments adjust with market rates, keeping prices relatively stable."
+  },
+  {
+    "question": "What is currency risk in international bonds?",
+    "answer": "The risk that currency fluctuations will affect the investment’s value when converted back to the investor’s home currency."
+  },
+  {
+    "question": "What is a sovereign wealth fund?",
+    "answer": "A state-owned investment fund that manages national reserves by investing in global assets."
+  },
+  {
+    "question": "What motivates countries to create sovereign wealth funds?",
+    "answer": "To diversify national wealth, stabilize budgets, and invest surplus revenues such as oil or commodity income."
+  },
+  {
+    "question": "What is the purpose of diversification in international investing?",
+    "answer": "To reduce portfolio risk by adding assets that may be less correlated with domestic markets."
+  },
+  {
+    "question": "Why do emerging markets offer higher expected returns?",
+    "answer": "Because they carry higher political, economic, and currency risks that require additional compensation."
+  },
+  {
+    "question": "What is political risk in international investments?",
+    "answer": "The risk of losses due to changes in government, regulations, taxation, or instability."
+  },
+  {
+    "question": "What is expropriation risk?",
+    "answer": "The risk that a foreign government may seize or nationalize private assets."
+  },
+  {
+    "question": "Why is corporate governance risk important in international investing?",
+    "answer": "Because weak governance increases the likelihood of fraud, mismanagement, and shareholder value destruction."
+  },
+  {
+    "question": "What is purchasing power parity (PPP)?",
+    "answer": "An economic theory stating that exchange rates adjust to equalize the price of identical goods across countries."
+  },
+  {
+    "question": "What is interest rate parity (IRP)?",
+    "answer": "A theory stating that differences in interest rates between countries are offset by expected exchange rate changes."
+  },
+  {
+    "question": "Why do central banks intervene in foreign exchange markets?",
+    "answer": "To stabilize currency values, control inflation, or support economic growth."
+  },
+  {
+    "question": "What is a currency forward contract?",
+    "answer": "A contract that locks in an exchange rate for a future transaction, eliminating currency risk."
+  },
+  {
+    "question": "What is a currency option?",
+    "answer": "A derivative giving the holder the right but not the obligation to buy or sell a currency at a specified rate."
+  },
+  {
+    "question": "What is a carry trade?",
+    "answer": "An investment strategy that borrows in a low-interest-rate currency to invest in a high-interest-rate currency."
+  },
+  {
+    "question": "Why is the carry trade risky?",
+    "answer": "Because unexpected currency movements can wipe out interest gains and cause large losses."
+  },
+  {
+    "question": "What is the main purpose of an equity index?",
+    "answer": "To track the performance of a specific market, sector, or asset class."
+  },
+  {
+    "question": "What distinguishes a total return index from a price index?",
+    "answer": "A total return index includes dividends, while a price index reflects only price changes."
+  },
+  {
+    "question": "Why are ESG (environmental, social, governance) criteria increasingly used in investing?",
+    "answer": "Because they help evaluate long-term sustainability, risk management quality, and corporate responsibility."
+  },
+  {
+    "question": "What is socially responsible investing (SRI)?",
+    "answer": "An investment approach that screens companies based on ethical, environmental, and social criteria."
+  },
+  {
+    "question": "Why do some investors avoid companies with poor ESG ratings?",
+    "answer": "Because poor ESG performance may signal governance problems, higher risk, or future regulatory penalties."
+  },
+  {
+    "question": "What is impact investing?",
+    "answer": "Investing with the intention of generating measurable social or environmental impact alongside financial returns."
+  },
+  {
+    "question": "Why are green bonds issued?",
+    "answer": "To finance environmentally friendly projects such as renewable energy or energy efficiency."
+  },
+  {
+    "question": "What is the primary purpose of corporate financial statements?",
+    "answer": "To provide investors with accurate and comparable information regarding a firm’s financial condition and performance."
+  },
+  {
+    "question": "What is revenue recognition?",
+    "answer": "The accounting principle that determines when revenue should be recorded, typically when it is earned."
+  },
+  {
+    "question": "What is earnings management?",
+    "answer": "The manipulation of financial reporting to present a more favorable view of the company’s performance."
+  },
+  {
+    "question": "Why is free cash flow important to investors?",
+    "answer": "Because it measures the cash available for dividends, debt reduction, and reinvestment."
+  },
+  {
+    "question": "What is return on equity (ROE)?",
+    "answer": "A profitability ratio measuring how efficiently a firm uses shareholder equity to generate profits."
+  },
+  {
+    "question": "What is the DuPont decomposition of ROE?",
+    "answer": "ROE = Profit Margin × Asset Turnover × Financial Leverage."
+  },
+  {
+    "question": "Why do investors analyze leverage ratios?",
+    "answer": "Because leverage affects a company's risk, cost of capital, and ability to meet obligations."
+  },
+  {
+    "question": "What is the price-to-earnings (P/E) ratio?",
+    "answer": "A valuation metric that compares a company’s share price to its earnings per share."
+  },
+  {
+    "question": "Why do growth stocks tend to have high P/E ratios?",
+    "answer": "Because investors expect higher future earnings growth from growth companies."
+  },
+  {
+    "question": "What is the price-to-book (P/B) ratio?",
+    "answer": "A valuation ratio comparing market value to book value of equity."
+  },
+  {
+    "question": "Why might a low P/B ratio indicate a value stock?",
+    "answer": "Because the market may undervalue the firm relative to its net assets, offering potential upside."
+  },
+  {
+    "question": "What is market capitalization?",
+    "answer": "The total market value of a company’s outstanding shares, calculated as share price times shares outstanding."
+  },
+  {
+    "question": "Why do large-cap stocks tend to be less volatile?",
+    "answer": "Because they are more established companies with stable earnings and broader diversification."
+  },
+  {
+    "question": "What is equity beta?",
+    "answer": "A measure of the sensitivity of a company’s equity returns to overall market movements."
+  },
+  {
+    "question": "Why does leverage increase equity beta?",
+    "answer": "Because debt amplifies the volatility of equity returns by increasing financial risk."
+  },
+  {
+    "question": "What is the weighted average cost of capital (WACC)?",
+    "answer": "The average rate a company is expected to pay its debt and equity holders, weighted by capital structure proportions."
+  },
+  {
+    "question": "Why is WACC important in valuation?",
+    "answer": "Because it is used as the discount rate for future cash flows when valuing companies or projects."
+  },
+  {
+    "question": "What is discounted cash flow (DCF) valuation?",
+    "answer": "A valuation method estimating value based on the present value of expected future cash flows."
+  },
+  {
+    "question": "Why do analysts use sensitivity analysis in valuation?",
+    "answer": "To understand how changes in key assumptions affect estimated value."
+  },
+  {
+    "question": "What is scenario analysis?",
+    "answer": "A method that evaluates valuation under different potential future scenarios such as optimistic, base, and pessimistic cases."
+  },
+  {
+    "question": "What is relative valuation?",
+    "answer": "A valuation method that compares a company’s multiples (such as P/E or EV/EBITDA) to peers or industry averages."
+  },
+  {
+    "question": "Why do private equity investors use EBITDA multiples?",
+    "answer": "Because EBITDA approximates operating cash flow and allows comparison across companies with different capital structures."
+  },
+  {
+    "question": "What is enterprise value (EV)?",
+    "answer": "The total value of a company’s operating assets, calculated as market capitalization plus debt minus cash."
+  },
+  {
+    "question": "Why do analysts prefer EV/EBITDA over P/E in some cases?",
+    "answer": "Because EV/EBITDA is unaffected by leverage or capital structure differences."
+  },
+  {
+    "question": "What is a leveraged buyout (LBO)?",
+    "answer": "A transaction where a company is acquired primarily using debt, with the acquired company’s assets serving as collateral."
+  },
+  {
+    "question": "Why do LBOs use high leverage?",
+    "answer": "Because leverage magnifies returns to equity holders if the investment performs well."
+  },
+  {
+    "question": "What is the main risk of an LBO?",
+    "answer": "High leverage increases the risk of financial distress or bankruptcy if cash flows fall short."
+  },
+  {
+    "question": "What is a merger?",
+    "answer": "A combination of two companies into a single entity, usually to achieve strategic or financial benefits."
+  },
+  {
+    "question": "What is an acquisition?",
+    "answer": "When one company purchases another and takes control of its operations and assets."
+  },
+  {
+    "question": "Why do companies pursue mergers and acquisitions (M&A)?",
+    "answer": "Motivations include synergies, market expansion, cost reduction, and diversification."
+  },
+  {
+    "question": "What are synergy benefits in M&A?",
+    "answer": "Benefits that arise when the combined company creates more value than the sum of the standalone companies."
+  },
+  {
+    "question": "What is horizontal integration?",
+    "answer": "A merger between firms in the same industry and at the same stage of production."
+  },
+  {
+    "question": "What is vertical integration?",
+    "answer": "A merger between companies at different stages of the supply chain."
+  },
+  {
+    "question": "What is hostile takeover?",
+    "answer": "An acquisition attempt opposed by the target firm's management."
+  },
+  {
+    "question": "What is a poison pill defense?",
+    "answer": "A strategy that makes the target firm less attractive or more expensive to acquire, discouraging hostile takeovers."
+  }
+]
+
+
