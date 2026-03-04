@@ -1,12 +1,15 @@
+import os
 from langchain_openai import ChatOpenAI
 
-JENIYA_BASE_URL = "https://jeniya.top/v1"
-JENIYA_API_KEY = "sk-oP1UBX5DQjEBiyUxeyOEEAhnV3ayG7RPx29wVMZcwCawPTIE"
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://jeniya.top/v1")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+if not OPENAI_API_KEY:
+    raise ValueError("Missing OPENAI_API_KEY. Set it in your environment before running this script.")
 
 llm = ChatOpenAI(
     model="gpt-4o",
-    openai_api_key=JENIYA_API_KEY,
-    openai_api_base=JENIYA_BASE_URL,
+    openai_api_key=OPENAI_API_KEY,
+    openai_api_base=OPENAI_BASE_URL,
     temperature=0.7
 )
 

@@ -2,20 +2,8 @@ import json
 import os
 
 import pandas as pd
-import torch
-from langchain_classic.chains.combine_documents import create_stuff_documents_chain
-from langchain_classic.chains.retrieval import create_retrieval_chain
-from langchain_core.prompts import ChatPromptTemplate
-from langchain_deepseek import ChatDeepSeek
-from langchain_community.vectorstores import FAISS
-from langchain_community.embeddings import HuggingFaceBgeEmbeddings
-from typing import List, Dict, Any, Tuple
-from RAGsystem import RagSystem
-from typing import List, Dict, Any, Optional
-
-DEEPSEEK_KEY = "sk-3607d271ba3049349c2cefee5c4b6925"
-os.environ["DEEPSEEK_API_KEY"] = DEEPSEEK_KEY
-INDEX_PATH = "data/faiss_index"
+from typing import Optional
+from RAGsystem import RagSystem, INDEX_PATH
 
 
 def load_qa_data_for_rag(json_file_path: str) -> Optional[pd.DataFrame]:
@@ -79,7 +67,7 @@ if __name__ == "__main__":
     split_index = len(qa_df) // 10
     small_qa_df = qa_df.iloc[:split_index]
     #small_qa_df = qa_df
-    my_rag = RagSystem(index_path="data/new_faiss_index" ,retriever_type="hybrid")
+    my_rag = RagSystem(index_path=os.getenv("RAG_INDEX_PATH", INDEX_PATH), retriever_type="hybrid")
     final_df = get_eval_dataset(small_qa_df, my_rag)
     final_df.to_json(
         'data/dataset/eval_time.json',

@@ -139,14 +139,14 @@ def build_faiss_index(chunks, save_path, embedding_model):
 # ------------------------------------------------------------
 def main():
     SOURCE = "investment.pdf"        # 👉 你可以改成目录或网页
-    SAVE_PATH = "data/new_model_faiss_index"   # 👉 存储目录
+    SAVE_PATH = os.getenv("RAG_INDEX_PATH", "data/new_faiss_index")   # 👉 存储目录
     docs = load_documents(SOURCE)    # 加载文档
     chunks = split_documents(docs)   # 分块
 
     # choose model
     # text-embedding-3-small
     # BAAI/bge-small-en
-    build_faiss_index(chunks, SAVE_PATH, embedding_model="text-embedding-3-small")
+    build_faiss_index(chunks, SAVE_PATH, embedding_model="BAAI/bge-small-en")
 
 
 if __name__ == "__main__":

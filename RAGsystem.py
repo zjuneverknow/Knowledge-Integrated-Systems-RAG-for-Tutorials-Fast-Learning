@@ -9,14 +9,12 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_deepseek import ChatDeepSeek
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
-from typing import List, Dict, Any, Tuple
+from typing import List, Tuple
 from langchain_community.retrievers import BM25Retriever
 
 
 # --- Retaining Original Configuration ---
-DEEPSEEK_KEY = "sk-3607d271ba3049349c2cefee5c4b6925"
-os.environ["DEEPSEEK_API_KEY"] = DEEPSEEK_KEY
-INDEX_PATH = "data/faiss_index"
+INDEX_PATH = os.getenv("RAG_INDEX_PATH", "data/new_faiss_index")
 
 
 # ----------------------------------------------------
@@ -26,7 +24,7 @@ class RagSystem:
     def __init__(
             self,
             index_path: str = INDEX_PATH,
-            deepseek_key: str = DEEPSEEK_KEY,
+            deepseek_key: str | None = None,
             embedding: str = "BAAI/bge-small-en",
             retriever_type: str = "mmr"  # 默认为 "mmr", 可选 "hybrid"
     ):
@@ -35,6 +33,10 @@ class RagSystem:
         """
         print("Initializing RAG System components...")
         self.retriever_type = retriever_type.lower()
+        api_key = deepseek_key or os.getenv("DEEPSEEK_API_KEY")
+        if not api_key:
+            raise ValueError("Missing DEEPSEEK_API_KEY. Set it in your environment before running.")
+        os.environ["DEEPSEEK_API_KEY"] = api_key
 
         # 1. LLM Initialization
         self.llm = ChatDeepSeek(model="deepseek-chat", temperature=0)
@@ -120,7 +122,7 @@ class RagSystem:
 
         print("RAG System initialization complete.")
 
-    def run_inference(self, query: str) -> Tuple[str, List[str]]:
+    def run_inference(self, query: str) -> Tuple[str, List[str], float]:
         """
         Runs the RAG chain inference and returns the answer and contexts.
         """
@@ -148,13 +150,14 @@ if __name__ == "__main__":
         query = "Where are newly issued securities first sold to investors?"
 
         # Run inference
-        answer, contexts = my_rag_system.run_inference(query)
+        answer, contexts, latency = my_rag_system.run_inference(query)
 
         print("\n" + "=" * 50)
         print(f"User Query: {query}")
         print("=" * 50)
         print("Final Answer:")
         print(answer)
+        print(f"Latency: {latency:.3f}s")
 
         print("\n--- Retrieved Context Information (for Ragas evaluation) ---")
         # Print the retrieved document chunks

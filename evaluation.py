@@ -13,12 +13,13 @@ from ragas.embeddings import LangchainEmbeddingsWrapper
 # ==========================
 #   API 配置
 # ==========================
-JENIYA_BASE_URL = "https://jeniya.top/v1"
-JENIYA_API_KEY = "sk-oP1UBX5DQjEBiyUxeyOEEAhnV3ayG7RPx29wVMZcwCawPTIE"
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://jeniya.top/v1")
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+if not OPENAI_API_KEY:
+    raise ValueError("Missing OPENAI_API_KEY. Set it in your environment before running evaluation.")
 
-os.environ["OPENAI_API_KEY"] = JENIYA_API_KEY
-os.environ["OPENAI_API_BASE"] = JENIYA_BASE_URL
-os.environ["OPENAI_BASE_URL"] = JENIYA_BASE_URL
+os.environ["OPENAI_API_BASE"] = OPENAI_BASE_URL
+os.environ["OPENAI_BASE_URL"] = OPENAI_BASE_URL
 
 
 # ==========================
@@ -26,15 +27,15 @@ os.environ["OPENAI_BASE_URL"] = JENIYA_BASE_URL
 # ==========================
 llm = ChatOpenAI(
     model="gpt-4o",
-    openai_api_key=JENIYA_API_KEY,
-    openai_api_base=JENIYA_BASE_URL,
+    openai_api_key=OPENAI_API_KEY,
+    openai_api_base=OPENAI_BASE_URL,
     temperature=0.7,
 )
 
 embeddings = OpenAIEmbeddings(
     model="text-embedding-3-small",
-    openai_api_key=JENIYA_API_KEY,
-    openai_api_base=JENIYA_BASE_URL,
+    openai_api_key=OPENAI_API_KEY,
+    openai_api_base=OPENAI_BASE_URL,
 )
 
 evaluator_llm = LangchainLLMWrapper(llm)
