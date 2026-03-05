@@ -1,5 +1,6 @@
 import os
 import time
+from dotenv import load_dotenv
 
 import torch
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
@@ -11,6 +12,8 @@ from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 from typing import List, Tuple
 from langchain_community.retrievers import BM25Retriever
+
+load_dotenv()
 
 
 # --- Retaining Original Configuration ---

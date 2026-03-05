@@ -1,6 +1,7 @@
 import os
 import pandas as pd
 from datasets import Dataset
+from dotenv import load_dotenv
 
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 
@@ -8,6 +9,8 @@ from ragas import evaluate
 from ragas.metrics import faithfulness, context_precision, answer_similarity
 from ragas.llms import LangchainLLMWrapper
 from ragas.embeddings import LangchainEmbeddingsWrapper
+
+load_dotenv()
 
 
 # ==========================

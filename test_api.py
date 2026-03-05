@@ -1,8 +1,11 @@
 import os
 from langchain_openai import ChatOpenAI
+from dotenv import load_dotenv
+load_dotenv()
 
 OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://jeniya.top/v1")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
 if not OPENAI_API_KEY:
     raise ValueError("Missing OPENAI_API_KEY. Set it in your environment before running this script.")
 

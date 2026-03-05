@@ -3,7 +3,10 @@ import os
 
 import pandas as pd
 from typing import Optional
+from dotenv import load_dotenv
 from RAGsystem import RagSystem, INDEX_PATH
+
+load_dotenv()
 
 
 def load_qa_data_for_rag(json_file_path: str) -> Optional[pd.DataFrame]:
